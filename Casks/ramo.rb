@@ -1,6 +1,6 @@
 cask "ramo" do
-  version "1.1.0"
-  sha256 "465af91e25e3c315cadea388e8a551bce82e149dc34451b6b23436c85e36ac63"
+  version "1.1.1"
+  sha256 "395ed9e2083203957c5199c6ca211e21652562a4bfd62aa3ffce60a65bd43054"
 
   url "https://downloads.ramogit.app/Ramo-#{version}.dmg"
   name "Ramo"
